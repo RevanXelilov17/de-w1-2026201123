@@ -12,7 +12,7 @@ Data Engineering - Week 1
 
 \- Operating System: Windows
 
-\- Python: \[versiyanı sonra dəqiqləşdirəcəyik]
+\- Python: 3.13.3
 
 \- Virtual Environment: .venv
 
